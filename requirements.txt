@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.7
+huggingface_hub>=0.23
+transformers>=4.51
+sentencepiece>=0.2
+protobuf>=4.25
+tiktoken>=0.7

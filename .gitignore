@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+
+# Runtime outputs
+outputs/
+*.mp4
+
+# Models / caches
+models/
+.cache/
+
+# Local checkout of LTX upstream
+LTX-2/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
